@@ -1,0 +1,1 @@
+{"description":"A program that draws the cutest tiny robot buddy holding a cup of coffee — entirely in code. make.fun entry for the Tiny Robot Coffee Buddy Art Jam.","license":"MIT","main":"main.ts","name":"tiny-robot-coffee-buddy","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
